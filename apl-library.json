@@ -1,20 +1,20 @@
 {
-  "name": "substrait",
-  "package": "substrait",
-  "version": "1.0.0",
-  "title": "مكتبة substrait — مكتبة substrait للغة APL للغة APL",
-  "description": "مكتبة substrait للغة APL. كلمات عربية للغة APL تلف حزمة substrait.",
-  "entry": "substrait_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "substrait"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "substrait"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-substrait"
+ "name": "substrait",
+ "package": "substrait",
+ "version": "1.0.0",
+ "title": "مكتبة substrait للغة APL",
+ "description": "مكتبة substrait للغة APL. كلمات عربية للغة APL تلف حزمة substrait.",
+ "entry": "substrait_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "substrait"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "substrait"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-substrait"
 }
