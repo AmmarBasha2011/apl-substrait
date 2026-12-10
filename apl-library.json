@@ -3,7 +3,7 @@
  "package": "substrait",
  "version": "1.0.0",
  "title": "مكتبة substrait للغة APL",
- "description": "مكتبة substrait للغة APL. كلمات عربية للغة APL تلف حزمة substrait.",
+ "description": "بناء خطط استعلام Substrait بأسماء عربية: العلاقات والأنواع.",
  "entry": "substrait_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
